@@ -8,31 +8,27 @@ public class Main {
         int age = 10;
         if (age >= 18) {
             System.out.println("Вам 18 или более  лет, Вы совершеннолетний ");
-        }
-        if (age < 18) {
+        } else {
             System.out.println("Вам меньше 18 лет, Вы не достигли совершеннолетия, нужно немного подождать ");
         }
         // Задача № 2
-        {
+
             int temp = 5;
             if (temp <= 5) {
                 System.out.println("На улице " + temp + " градуса , нужно надеть шапку ");
-            }
-            if (temp > 5) {
+            } else {
                 System.out.println("На улице " + temp + " градусов, шапку одевать не надо ");
             }
             //Задача № 3
-            {
+
                 int speed = 60;
                 if (speed > 60) {
                     System.out.println("Скорость  " + speed + "  км/ч, прийдётся заплатить штраф");
-                }
-
-                if (speed <= 60) {
+                } else {
                     System.out.println("Скорость " + speed + " км/ч,  можно ездтить спокойно");
                 }
                 // Задача № 4
-                {
+
                     int age1 = 4;
                     if (age1 >= 2 && age1 <= 6) {
                         System.out.println("Ваш возраст  равен " + age1 + " годам, Вам надо ходить в садик");
@@ -47,7 +43,7 @@ public class Main {
                         System.out.println("Ваш возраст  равен " + age1 + " годам, Вам надо ходить на работу");
                     }
                     // Задача № 5
-                    {
+
                        int age2 = 2;
                        if (age2 <= 5) {
                            System.out.println("Ваш возраст равен " + age2 + " годам, Вы не можете кататься на атракционе");
@@ -59,40 +55,37 @@ public class Main {
                            System.out.println("Ваш возраст равен " + age2 + " годам, Вы можете кататься на атракционе без сопровождения взрослого");
                        }
                        // Задача № 6
-                        {
+
                             int people = 103;
                             if (people <= 60) {
                                 System.out.println("В вагоне есть свободные сидячие места ");
                             }
                             else if (people > 60 && people <= 102) {
                                 System.out.println("В вагоне есть свободные стоячие места");
-                            }
-                            else {
+                            } else {
                                 System.out.println("Вагон заполнен, свободых мест нет");
                             }
                             // Задача № 7
-                            {
+
                                 int one = 210;
-                                int two = 4;
+                                int two = 567;
                                 int three = 280;
                                 if (one > two && one > three) {
                                     System.out.println(one);
-                                }
-                                else if (two > three) {
+                                } else if (two > three) {
                                     System.out.println(two);
-                                }
-                                else {
+                                } else {
                                     System.out.println(three);
                                 }
                             }
                                 }
 
-                            }
-                            }
-                        }
-                       }
-                    }
-                }
+
+
+
+
+
+
 
 
 
