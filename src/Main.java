@@ -3,7 +3,7 @@
 public class Main {
     public static void main(String[] args) {
 
-        //Задача № 1
+        //Задача №  1
 
         int age = 10;
         if (age >= 18) {
